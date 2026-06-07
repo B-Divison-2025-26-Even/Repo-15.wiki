@@ -4,7 +4,7 @@
 
 ### Design Thinking
 
-- [[0. ED Worksheet]]
+
 - [[1. Team Information]]
 - [[2. Pertinent Information Gathering]]
 - [[3. Problem Definition]]
